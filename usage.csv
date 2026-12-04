@@ -24,3 +24,8 @@ odds_api,2026-12-03T18:43:12Z,2,https://api.the-odds-api.com/v4/sports/soccer_sp
 odds_api,2026-12-03T18:43:12Z,2,https://api.the-odds-api.com/v4/sports/soccer_italy_serie_a/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
 odds_api,2026-12-03T18:43:12Z,2,https://api.the-odds-api.com/v4/sports/soccer_germany_bundesliga/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
 odds_api,2026-12-03T18:43:12Z,2,https://api.the-odds-api.com/v4/sports/soccer_france_ligue_one/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
+odds_api,2026-12-04T19:35:36Z,2,https://api.the-odds-api.com/v4/sports/soccer_epl/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
+odds_api,2026-12-04T19:35:36Z,2,https://api.the-odds-api.com/v4/sports/soccer_spain_la_liga/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
+odds_api,2026-12-04T19:35:36Z,2,https://api.the-odds-api.com/v4/sports/soccer_italy_serie_a/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
+odds_api,2026-12-04T19:35:36Z,2,https://api.the-odds-api.com/v4/sports/soccer_germany_bundesliga/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu
+odds_api,2026-12-04T19:35:36Z,2,https://api.the-odds-api.com/v4/sports/soccer_france_ligue_one/odds?markets=h2h%2Ctotals&oddsFormat=decimal&regions=eu

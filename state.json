@@ -1,21 +1,23 @@
 {
- "credits_remaining_reported": "490",
+ "credits_remaining_reported": "480",
  "last_pull": {
   "soccer_epl": {
    "close": "2026-11-27T19:47:53Z",
-   "open": "2026-12-03T18:43:12Z"
+   "open": "2026-12-04T19:35:36Z"
   },
   "soccer_france_ligue_one": {
+   "close": "2026-12-04T19:35:36Z",
    "open": "2026-12-03T18:43:12Z"
   },
   "soccer_germany_bundesliga": {
-   "open": "2026-12-03T18:43:12Z"
+   "open": "2026-12-04T19:35:36Z"
   },
   "soccer_italy_serie_a": {
+   "close": "2026-12-04T19:35:36Z",
    "open": "2026-12-03T18:43:12Z"
   },
   "soccer_spain_la_liga": {
-   "close": "2026-11-27T19:47:53Z",
+   "close": "2026-12-04T19:35:36Z",
    "open": "2026-12-03T18:43:12Z"
   }
  }
